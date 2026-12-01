@@ -577,8 +577,8 @@ prowlarr
 Rule-based media library cleanup tool that removes stale content from Jellyfin/Plex via Sonarr/Radarr.
 
 - **Category**: Media / Movies & TV
-- **GitHub**: https://github.com/jorenn92/Maintainerr
-- **Docker Image**: `jorenn92/maintainerr`
+- **GitHub**: https://github.com/Maintainerr/Maintainerr
+- **Docker Image**: `maintainerr/maintainerr`
 - **Default Port**: 6246
 - **Key Features**:
   - Define rules to identify unwatched or old media

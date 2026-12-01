@@ -1,6 +1,6 @@
 # MAINTAINERR
-# GitHub: https://github.com/jorenn92/Maintainerr
-# Image: jorenn92/maintainerr
+# GitHub: https://github.com/Maintainerr/Maintainerr
+# Image: maintainerr/maintainerr
 # Docs: https://docs.maintainerr.info/
 #
 # A tool for managing your media library. Define rules to automatically delete
@@ -8,7 +8,7 @@
 
 services:
   maintainerr:
-    image: jorenn92/maintainerr:latest
+    image: maintainerr/maintainerr:latest
     container_name: maintainerr
     hostname: maintainerr
     restart: unless-stopped
